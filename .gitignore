@@ -1,0 +1,9 @@
+.venv/
+.idea/
+__pycache__/
+*.pyc
+runtime_data/
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+backend/.pytest_cache/
